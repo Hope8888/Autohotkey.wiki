@@ -1,0 +1,19 @@
+# 1
+## 2
+### 3
+
+<div class="center" style="width: auto; margin-left: auto; margin-right: auto;">置中的文字</div>
+
+<poem lang="fr" style="float:left;">Frère Jacques, frère Jacques,
+Dormez-vous? Dormez-vous?
+Sonnez les matines! Sonnez les matines!
+Ding, dang, dong. Ding, dang, dong.</poem>
+<poem style="margin-left:2em; float:left;">賈克修士，賈克修士，
+您在睡覺嗎？您在睡覺嗎？
+快去敲做日課的鐘！快去敲做日課的鐘！
+叮，叮，鐺。叮，叮，鐺。</poem>{{Clear|left}}
+
+<table>
+<tr>1</tr>
+<td>2</td><td>2</td>
+</table>
